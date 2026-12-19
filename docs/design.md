@@ -22,15 +22,15 @@ The [prototype homepage](design/prototype/index.html), [About page](design/proto
 
 ## Page structure and content
 
-| Page or section                | Purpose and proposed content                                                                                                                                                                                                          |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Masthead                       | Minwell Consulting wordmark, plus Home, About, Projects and Contact links.                                                                                                                                                            |
-| Home (`/`)                     | Tom's name, hands-on engineering leadership identity, short first-person introduction, availability, a contact invitation and the White Rabbit illustration.                                                                          |
-| Recent projects (`/#projects`) | Scrumbop, Primetime and Minwell with concise descriptions and links to their public destinations.                                                                                                                                     |
-| How I work                     | A short explanation of the owner's AI-assisted development process with links to the original pitch, Project and a representative step PR.                                                                                            |
-| Work with me (`/#contact`)     | Availability for full-time engineering leadership and modest consulting, contracting and part-time work, with the approved contact route.                                                                                             |
-| About (`/about/`)              | The owner-supplied portrait, more personal introduction, English literature and creative-writing background, and concrete career highlights at Doxo and FormulaFolios. Include a link to the approved résumé or professional profile. |
-| Footer                         | The Minwell identity and links to the public GitHub and LinkedIn profiles.                                                                                                                                                            |
+| Page or section                | Purpose and proposed content                                                                                                                                                                                                      |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Masthead                       | Minwell Consulting wordmark, plus Home, About, Projects and Contact links.                                                                                                                                                        |
+| Home (`/`)                     | Tom's name, hands-on engineering leadership identity, short first-person introduction, availability, contact and résumé links, and the White Rabbit illustration.                                                                 |
+| Recent projects (`/#projects`) | Scrumbop, Primetime and Minwell with concise descriptions and links to their public destinations.                                                                                                                                 |
+| How I work                     | A short explanation of the owner's AI-assisted development process with links to the original pitch, Project and a representative step PR.                                                                                        |
+| Work with me (`/#contact`)     | Availability for full-time engineering leadership and modest consulting, contracting and part-time work, with the approved contact route.                                                                                         |
+| About (`/about/`)              | The owner-supplied portrait, more personal introduction, English literature and creative-writing background, and concrete career highlights at Doxo and FormulaFolios. Include links to the approved résumé and LinkedIn profile. |
+| Footer                         | The Minwell identity and links to the public GitHub and LinkedIn profiles.                                                                                                                                                        |
 
 The prototype contains the complete proposed copy for both pages. Tom’s [Recruiters wiki](https://wiki.klenwell.com/view/Recruiters) is a reference for his preferred direct language about building teams, improving development and being contacted by email. The website’s availability and career information follow the approved launch milestone and the current job-search direction. In particular, the About page draws on the career outcomes agreed in the milestone, including the Doxo team's AI-first transition and Rails upgrade, and the engineering organization Tom built at FormulaFolios. The projects and consulting section keeps the independent projects and practical experience central to the story.
 
@@ -89,6 +89,7 @@ Test the rendered headings, explicit page navigation, professional and project l
 - Tom shortlisted Asul and Manrope for titles and requested six additional regular-width options, including Barlow. For editorial text, Tom shortlisted Source Serif 4, Newsreader, Libre Caslon Text and Lora.
 - Tom approved standard-width Barlow and Lora as the final typeface pairing. See the [selection recorded on the design ticket](https://github.com/klenwell/minwell/issues/9#issuecomment-7876217402).
 - Tom supplied the About page portrait. The prototype uses a metadata-free copy of the original image.
+- Tom approved this [résumé in Google Docs](https://docs.google.com/document/d/1k-SOB2kpm5yhFdQIT9x5ROUYxtxNsxrrAM6gbiIWtlw/edit?usp=sharing). Link to it from the homepage and About introductions, with LinkedIn available for the professional profile.
 - Tom identified the exact White Rabbit illustration in Project Gutenberg (image 2).
 - Use [klenwell@gmail.com](mailto:klenwell@gmail.com) as the primary public contact route; retain the LinkedIn profile as an additional link. This is the contact email listed on Tom’s Recruiters wiki.
 
@@ -96,6 +97,5 @@ Test the rendered headings, explicit page navigation, professional and project l
 
 - Approve or revise the overall visual direction, colors, homepage and About compositions, and the proposed copy in the prototype.
 - Review the supplied portrait’s presentation on the About prototype.
-- Confirm whether the initial site links to LinkedIn for the résumé/profile, the [résumé document linked from the Recruiters wiki](https://docs.google.com/document/d/17uj7e9-M1CYo4t6z4yot6Nfr35Pnx946wv0_cV2QE-M), or an owner-approved existing résumé PDF ahead of the Professional launch epic.
 
 Record agreed decisions here and in the corresponding issue comments before starting the page implementation. Tom's review and merge of the design step approve the proposed design and content direction.
