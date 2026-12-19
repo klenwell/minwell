@@ -25,6 +25,10 @@ Use [Open Epics](https://github.com/users/klenwell/projects/6/views/1) to find a
 
 Every epic, step and bug belongs to its milestone and is added to the Project. Use the [issue and PR formats](docs/workflow.md) for all tickets and PRs. Acceptance criteria use **must** for required outcomes and **should** for recommended outcomes whose omission needs an explanation in the PR. Stories describe the experience from the user's perspective.
 
+### Protect main
+
+The repository's active **Protect main** ruleset requires pull requests and a passing **Lint, test and build** CI check from GitHub Actions before merging. PR branches must be up to date with `main`, and the owner approves changes by merging with a merge commit. The ruleset blocks force pushes and branch deletion and has no bypass actors. Make changes on step branches and deliver them through PRs.
+
 ### Plan the work
 
 1. Preserve the owner's pitch. Discuss scope and decisions with the owner, draft a milestone document, and wait for approval before creating the matching GitHub milestone.
@@ -47,9 +51,11 @@ If the owner requests a change to product behavior or ticket scope during implem
 ### Close out an epic or milestone
 
 - Confirm all steps have been accepted or explicitly deferred with reasons. Record an Outcome in the epic's Notes with the result, date and lasting documentation or PR links.
-- Complete the epic's agreed release task and get the owner's go-ahead when publishing a release or changing production settings. Verify the version, merge commit and release notes.
+- Each epic ends with a release task titled `Release v<version>`. Update `package.json` and `package-lock.json` to the agreed version and include draft release notes in the PR for the owner's review. After the owner merges the PR and explicitly approves publishing, create the GitHub release with its tag on that verified merge commit. Verify the version, tag, commit and release notes.
 - Close the epic and mark it Done. Return to updated `main`, prune remote refs, and clean up branches verified as merged. The owner approves the next epic and its steps in the usual order.
 - Close the GitHub milestone when its agreed release has shipped and the owner's acceptance criteria are satisfied.
+
+Use [semantic versioning](https://semver.org/). During the initial launch milestone, completed epics get minor releases (`v0.1.0`, `v0.2.0`, and so on), culminating in `v1.0.0` when the milestone ships. Fixes get patch releases, and intermediate phases may use `v<version>-alpha.N` prereleases with the owner's approval. After the first major release, choose versions according to the changes in each release.
 
 ## Coding and quality
 
