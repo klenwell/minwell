@@ -8,7 +8,7 @@
 
 Minwell Consulting is Tom Atwell's professional home on the web. It should give a recruiter a quick understanding of his qualifications and availability, give a hiring manager evidence of his hands-on engineering leadership and AI-assisted development practice, and invite appropriate consulting conversations.
 
-The visual direction is light, elegant and minimal, evoking the typographic care of a well-made book or literary journal. The classic March Hare illustration and the literary and creative-writing background on the About page make the site recognizably Tom's. The proposed content uses a direct, unpretentious first-person voice.
+The visual direction is light, elegant and minimal, evoking the typographic care of a well-made book or literary journal. The classic White Rabbit illustration and the literary and creative-writing background on the About page make the site recognizably Tom's. The proposed content uses a direct, unpretentious first-person voice.
 
 ## Visual prototype
 
@@ -24,22 +24,23 @@ The [prototype homepage](design/prototype/index.html), [About page](design/proto
 | Page or section                | Purpose and proposed content                                                                                                                                                                                                            |
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Masthead                       | Minwell Consulting wordmark, plus Home, About, Projects and Contact links.                                                                                                                                                              |
-| Home (`/`)                     | Tom's name, hands-on engineering leadership identity, short first-person introduction, availability, a contact invitation and the March Hare illustration.                                                                              |
+| Home (`/`)                     | Tom's name, hands-on engineering leadership identity, short first-person introduction, availability, a contact invitation and the White Rabbit illustration.                                                                            |
 | Recent projects (`/#projects`) | Scrumbop, Primetime and Minwell with concise descriptions and links to their public destinations.                                                                                                                                       |
 | How I work                     | A short explanation of the owner's AI-assisted development process with links to the original pitch, Project and a representative step PR.                                                                                              |
 | Work with me (`/#contact`)     | Availability for full-time engineering leadership and modest consulting, contracting and part-time work, with the approved contact route.                                                                                               |
 | About (`/about/`)              | An approved LinkedIn portrait, more personal introduction, English literature and creative-writing background, and concrete career highlights at Doxo and FormulaFolios. Include a link to the approved résumé or professional profile. |
 | Footer                         | The Minwell identity and links to the public GitHub and LinkedIn profiles.                                                                                                                                                              |
 
-The prototype contains the complete proposed copy for both pages. In particular, the About page draws on the career outcomes agreed in the milestone, including the Doxo team's AI-first transition and Rails upgrade, and the engineering organization Tom built at FormulaFolios. The projects and consulting section keeps the independent projects and practical experience central to the story.
+The prototype contains the complete proposed copy for both pages. Tom’s [Recruiters wiki](https://wiki.klenwell.com/view/Recruiters) is a reference for his preferred direct language about building teams, improving development and being contacted by email. The website’s availability and career information follow the approved launch milestone and the current job-search direction. In particular, the About page draws on the career outcomes agreed in the milestone, including the Doxo team's AI-first transition and Rails upgrade, and the engineering organization Tom built at FormulaFolios. The projects and consulting section keeps the independent projects and practical experience central to the story.
 
-The homepage should lead with Tom as a person and engineering professional. The wordmark identifies Minwell Consulting, while the March Hare provides the visual reference to literature. Consulting copy should describe areas where Tom can help, with full-time employment remaining a primary goal.
+The homepage should lead with Tom as a person and engineering professional. The wordmark identifies Minwell Consulting, while the White Rabbit provides the visual reference to literature. Consulting copy should describe areas where Tom can help, with full-time employment remaining a primary goal.
 
 ## Visual system
 
 ### Type
 
-- **Baskervville**, a modern interpretation of Baskerville, for the wordmark, display headings, body text and italic captions. Use its regular and italic variable fonts, weights 400–700. Fallbacks are Georgia and Times New Roman. The prototype self-hosts WOFF2 font files from the [Google Fonts Baskervville source](https://github.com/google/fonts/tree/main/ofl/baskervville) under the included [SIL Open Font License](design/prototype/assets/Baskervville-OFL.txt).
+- **Bricolage Grotesque** for the wordmark and each page’s H1, with a distinctive contemporary sans-serif character, medium-heavy weight and tight editorial tracking. The prototype self-hosts the variable font from the [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque) under the included [SIL Open Font License](design/prototype/assets/Bricolage-Grotesque-OFL.txt).
+- **Baskervville**, a modern interpretation of Baskerville, for section headings, body text, subtitles and italic captions. Use its regular and italic variable fonts, weights 400–700. Fallbacks are Georgia and Times New Roman. The prototype self-hosts WOFF2 font files from the [Google Fonts Baskervville source](https://github.com/google/fonts/tree/main/ofl/baskervville) under the included [SIL Open Font License](design/prototype/assets/Baskervville-OFL.txt).
 - **System sans-serif** for navigation, links used as buttons, dates and utility text. This distinction keeps long passages comfortable while making navigation easily identifiable.
 - The proposed hero title ranges from approximately 52 to 84 px, section titles 34 to 42 px, body text 18 px, introductory paragraphs 20 px, and navigation and small labels about 14 px. Base text line height is 1.65, with tighter display headings. Limit longer prose to roughly 55–62 characters per line.
 
@@ -66,10 +67,10 @@ Computed contrast ratios are 13.70:1 for ink on paper, 6.33:1 for muted text on 
 
 ## Imagery and attribution
 
-| Asset      | Proposed treatment and source                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| March Hare | The color reproduction of the classic John Tenniel illustration from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:March-hare.jpg), marked public domain there. It is included in the prototype as the proposed candidate for Tom's avatar. Confirm the exact illustration with Tom before implementation. Display the full image with a restrained printed-plate frame and small caption identifying John Tenniel. Use descriptive alt text for the illustrated March Hare at the tea table. |
-| Portrait   | Use Tom's approved LinkedIn profile photo from [his profile](https://www.linkedin.com/in/klenwell/) or an owner-supplied copy of that photo. The public profile did not provide a retrievable full image during the design investigation. The neutral portrait placeholder reserves the proposed image space. Obtain the exact approved source and crop from Tom before implementing the About page. The portrait alt text will identify Tom Atwell.                                                        |
+| Asset        | Proposed treatment and source                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| White Rabbit | The owner's specified John Tenniel black-and-white illustration of the White Rabbit checking his watch, from [Project Gutenberg's Tenniel illustrations, image 2](https://www.gutenberg.org/files/114/114-h/114-h.htm#alice02). Use the original public-domain illustration with a restrained printed-plate frame against the paper background, a caption identifying John Tenniel, and descriptive alt text.                                        |
+| Portrait     | Use Tom's approved LinkedIn profile photo from [his profile](https://www.linkedin.com/in/klenwell/) or an owner-supplied copy of that photo. The public profile did not provide a retrievable full image during the design investigation. The neutral portrait placeholder reserves the proposed image space. Obtain the exact approved source and crop from Tom before implementing the About page. The portrait alt text will identify Tom Atwell. |
 
 The two visuals are the principal images of the initial site. Include project screenshots only where the owner approves them and they add meaningful information. Store approved image and font assets locally for reliable delivery and document their sources. Preserve image proportions and avoid decorative images that distract from the professional content.
 
@@ -79,12 +80,16 @@ Use the existing React, TypeScript and Vite foundation. A static multi-page buil
 
 Test the rendered headings, explicit page navigation, professional and project links, and meaningful accessibility attributes. Check the actual dev and production builds in a browser at desktop and mobile widths. Verify image assets, text contrast, keyboard focus, anchor navigation, direct About visits and refreshes, site metadata, and contact links. Add the project and consulting sections in the succeeding story once the core pages are working. The production deployment and custom domain are covered by the Publish website task.
 
+## Owner decisions (2026-12-19)
+
+- The owner generally likes the proposed visual direction and wants to evaluate a distinctive sans-serif wordmark and H1. The revised prototype uses Bricolage Grotesque for this treatment with Baskervville for the main editorial text.
+- Tom identified the exact White Rabbit illustration in Project Gutenberg (image 2).
+- Use [klenwell@gmail.com](mailto:klenwell@gmail.com) as the primary public contact route; retain the LinkedIn profile as an additional link. This is the contact email listed on Tom’s Recruiters wiki.
+
 ## Decisions for owner review
 
 - Approve or revise the overall visual direction, typography, colors, homepage and About compositions, and the proposed copy in the prototype.
-- Confirm that the pictured March Hare is the intended illustration, or provide the preferred reproduction.
 - Provide or identify the LinkedIn portrait to publish and approve its presentation. The prototype currently reserves its place.
-- Confirm which public address or LinkedIn contact link to display. The draft uses the LinkedIn profile as the contact route.
-- Confirm whether the initial site links to LinkedIn for the résumé/profile or includes an owner-approved existing résumé PDF ahead of the Professional launch epic.
+- Confirm whether the initial site links to LinkedIn for the résumé/profile, the [résumé document linked from the Recruiters wiki](https://docs.google.com/document/d/17uj7e9-M1CYo4t6z4yot6Nfr35Pnx946wv0_cV2QE-M), or an owner-approved existing résumé PDF ahead of the Professional launch epic.
 
 Record agreed decisions here and in the corresponding issue comments before starting the page implementation. Tom's review and merge of the design step approve the proposed design and content direction.

@@ -14,6 +14,15 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('assets/bricolage-grotesque.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --paper: #faf8f2;
@@ -23,6 +32,7 @@
   --rule: #d6cdbd;
   --inset: #eee9dd;
   --serif: Baskervville, Georgia, 'Times New Roman', serif;
+  --display: 'Bricolage Grotesque', system-ui, sans-serif;
   --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
@@ -87,8 +97,8 @@ a:focus-visible {
 
 .wordmark {
   color: var(--ink);
-  font-family: var(--serif);
-  font-size: 1.7rem;
+  font-family: var(--display);
+  font-size: 1.65rem;
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.025em;
@@ -133,7 +143,11 @@ h3 {
 }
 
 h1 {
+  font-family: var(--display);
   font-size: clamp(3.25rem, 6.5vw, 5.25rem);
+  font-weight: 550;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
 }
 
 h2 {
@@ -218,6 +232,10 @@ h3 {
   background: var(--paper);
 }
 
+.illustration img {
+  mix-blend-mode: multiply;
+}
+
 figcaption {
   margin-top: 0.6rem;
   color: var(--muted);
@@ -266,7 +284,7 @@ figcaption {
   margin-top: 1rem;
 }
 
-.split-section .primary-link {
+.split-section .actions {
   margin-top: 1.4rem;
 }
 
