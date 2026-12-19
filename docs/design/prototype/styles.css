@@ -24,7 +24,7 @@
 
 :root {
   color-scheme: light;
-  --paper: #faf8f2;
+  --paper: #fdfbf7;
   --ink: #272a24;
   --muted: #5a5d53;
   --accent: #345346;
@@ -143,7 +143,7 @@ h3 {
 
 h1 {
   font-family: var(--display);
-  font-size: clamp(3.25rem, 6.5vw, 5.25rem);
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
   font-weight: 600;
   line-height: 1.05;
   letter-spacing: -0.035em;
@@ -261,7 +261,22 @@ figcaption {
 }
 
 .projects h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
   color: var(--ink);
+}
+
+.project-icon {
+  display: block;
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: contain;
+}
+
+.rabbit-icon {
+  mix-blend-mode: multiply;
 }
 
 .projects p {
@@ -397,7 +412,6 @@ ul.inline-links {
     grid-column: 1;
     grid-row: 1;
     align-self: end;
-    font-size: clamp(2.5rem, 9vw, 3.2rem);
   }
 
   .introduction .subtitle {

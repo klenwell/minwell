@@ -59,6 +59,7 @@ Use [semantic versioning](https://semver.org/). During the initial launch milest
 
 ## Coding and quality
 
+- Use the Oxford comma in public-facing copy.
 - Use the agreed React, strict TypeScript, Vite and CSS stack. Keep dependencies and infrastructure minimal. Favor readable, secure, reliable code and semantic, accessible markup.
 - Keep data and calculations in ordinary TypeScript functions where that makes behavior easy to test. React components are responsible for rendering and interactions, with small components where they improve clarity.
 - Handle supported inputs and failures. Reuse established patterns and document decisions that affect maintainability. Keep deployment simple with GitHub Pages while the website is static.

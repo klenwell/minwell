@@ -190,7 +190,7 @@
 .combination-title {
   font-family: var(--preview-display);
   font-weight: 550;
-  font-size: clamp(2.4rem, 5.5vw, 4.5rem);
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
   line-height: 1.05;
   letter-spacing: -0.035em;
 }
