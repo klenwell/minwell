@@ -40,23 +40,15 @@ The homepage should lead with Tom as a person and engineering professional. The 
 
 ### Type
 
-The [typeface comparison](design/prototype/typefaces.html) presents eight alternatives for each of the two primary type roles, using actual homepage text. Select a display and editorial family to preview any of the sixty-four pairings with the White Rabbit illustration. The initial selection matches the current prototype.
+The [typeface comparison](design/prototype/typefaces.html) now reflects Tom's revised shortlist. Select a display and editorial family to preview any of the thirty-two pairings with the White Rabbit illustration. For title specimens, Tom prefers regular-width designs. The preview opens with Asul and Source Serif 4 for comparison.
 
-| Wordmark and H1       | Editorial headings and body |
-| --------------------- | --------------------------- |
-| Bricolage Grotesque   | Baskervville                |
-| Instrument Sans       | Crimson Pro                 |
-| Space Grotesk         | Source Serif 4              |
-| Archivo Narrow        | Cormorant Garamond          |
-| Asul                  | Newsreader                  |
-| Fahkwang              | Libre Caslon Text           |
-| Manrope               | Lora                        |
-| Barlow Semi Condensed | Spectral                    |
+- **Wordmark and H1** — Asul, Manrope, Barlow, Cabin, Figtree, Chivo, Jost and Rethink Sans.
+- **Editorial headings and body** — Source Serif 4, Newsreader, Libre Caslon Text and Lora.
 
 The additional comparison fonts are sourced from the [Google Fonts repository](https://github.com/google/fonts/tree/main/ofl). The WOFF2 files and their individual SIL Open Font Licenses are stored in [typeface-samples](design/prototype/typeface-samples/). The selected pairing will be included in the site implementation after owner review.
 
-- **Bricolage Grotesque** for the wordmark and each page’s H1, with a distinctive contemporary sans-serif character, medium-heavy weight and tight editorial tracking. The prototype self-hosts the variable font from the [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque) under the included [SIL Open Font License](design/prototype/assets/Bricolage-Grotesque-OFL.txt).
-- **Baskervville**, a modern interpretation of Baskerville, for section headings, body text, subtitles and italic captions. Use its regular and italic variable fonts, weights 400–700. Fallbacks are Georgia and Times New Roman. The prototype self-hosts WOFF2 font files from the [Google Fonts Baskervville source](https://github.com/google/fonts/tree/main/ofl/baskervville) under the included [SIL Open Font License](design/prototype/assets/Baskervville-OFL.txt).
+- **Bricolage Grotesque** (original prototype) for the wordmark and each page’s H1, with a distinctive contemporary sans-serif character, medium-heavy weight and tight editorial tracking. The prototype self-hosts the variable font from the [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque) under the included [SIL Open Font License](design/prototype/assets/Bricolage-Grotesque-OFL.txt).
+- **Baskervville** (original prototype), a modern interpretation of Baskerville, for section headings, body text, subtitles and italic captions. Use its regular and italic variable fonts, weights 400–700. Fallbacks are Georgia and Times New Roman. The prototype self-hosts WOFF2 font files from the [Google Fonts Baskervville source](https://github.com/google/fonts/tree/main/ofl/baskervville) under the included [SIL Open Font License](design/prototype/assets/Baskervville-OFL.txt).
 - **System sans-serif** for navigation, links used as buttons, dates and utility text. This distinction keeps long passages comfortable while making navigation easily identifiable.
 - The proposed hero title ranges from approximately 52 to 84 px, section titles 34 to 42 px, body text 18 px, introductory paragraphs 20 px, and navigation and small labels about 14 px. Base text line height is 1.65, with tighter display headings. Limit longer prose to roughly 55–62 characters per line.
 
@@ -99,6 +91,7 @@ Test the rendered headings, explicit page navigation, professional and project l
 ## Owner decisions (2026-12-19)
 
 - The owner generally likes the proposed visual direction and wants to evaluate a distinctive sans-serif wordmark and H1. The revised prototype uses Bricolage Grotesque for this treatment with Baskervville for the main editorial text.
+- Tom shortlisted Asul and Manrope for titles and requested six additional regular-width options, including Barlow. For editorial text, Tom shortlisted Source Serif 4, Newsreader, Libre Caslon Text and Lora.
 - Tom identified the exact White Rabbit illustration in Project Gutenberg (image 2).
 - Use [klenwell@gmail.com](mailto:klenwell@gmail.com) as the primary public contact route; retain the LinkedIn profile as an additional link. This is the contact email listed on Tom’s Recruiters wiki.
 
