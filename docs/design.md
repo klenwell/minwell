@@ -40,15 +40,10 @@ The homepage should lead with Tom as a person and engineering professional. The 
 
 ### Type
 
-The [typeface comparison](design/prototype/typefaces.html) now reflects Tom's revised shortlist. Select a display and editorial family to preview any of the thirty-two pairings with the White Rabbit illustration. For title specimens, Tom prefers regular-width designs. The preview opens with Asul and Source Serif 4 for comparison.
+Tom approved **Barlow and Lora** after reviewing the [interactive typeface comparison](design/prototype/typefaces.html). Both prototypes now use these families. The comparison retains the final shortlist, opens with the approved pair, and allows the owner to revisit the thirty-two combinations.
 
-- **Wordmark and H1** — Asul, Manrope, Barlow, Cabin, Figtree, Chivo, Jost and Rethink Sans.
-- **Editorial headings and body** — Source Serif 4, Newsreader, Libre Caslon Text and Lora.
-
-The additional comparison fonts are sourced from the [Google Fonts repository](https://github.com/google/fonts/tree/main/ofl). The WOFF2 files and their individual SIL Open Font Licenses are stored in [typeface-samples](design/prototype/typeface-samples/). The selected pairing will be included in the site implementation after owner review.
-
-- **Bricolage Grotesque** (original prototype) for the wordmark and each page’s H1, with a distinctive contemporary sans-serif character, medium-heavy weight and tight editorial tracking. The prototype self-hosts the variable font from the [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque) under the included [SIL Open Font License](design/prototype/assets/Bricolage-Grotesque-OFL.txt).
-- **Baskervville** (original prototype), a modern interpretation of Baskerville, for section headings, body text, subtitles and italic captions. Use its regular and italic variable fonts, weights 400–700. Fallbacks are Georgia and Times New Roman. The prototype self-hosts WOFF2 font files from the [Google Fonts Baskervville source](https://github.com/google/fonts/tree/main/ofl/baskervville) under the included [SIL Open Font License](design/prototype/assets/Baskervville-OFL.txt).
+- **Barlow** (standard width, semibold 600) for the wordmark and each page’s H1. The [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/barlow) is self-hosted as WOFF2 with its [SIL Open Font License](design/prototype/assets/barlow-OFL.txt).
+- **Lora** for section headings, body text, subtitles and italic captions. Use the regular and italic variable fonts, weights 400–700, with Georgia and Times New Roman as fallbacks. The [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/lora) is self-hosted as WOFF2 with its [SIL Open Font License](design/prototype/assets/lora-OFL.txt).
 - **System sans-serif** for navigation, links used as buttons, dates and utility text. This distinction keeps long passages comfortable while making navigation easily identifiable.
 - The proposed hero title ranges from approximately 52 to 84 px, section titles 34 to 42 px, body text 18 px, introductory paragraphs 20 px, and navigation and small labels about 14 px. Base text line height is 1.65, with tighter display headings. Limit longer prose to roughly 55–62 characters per line.
 
@@ -90,15 +85,15 @@ Test the rendered headings, explicit page navigation, professional and project l
 
 ## Owner decisions (2026-12-19)
 
-- The owner generally likes the proposed visual direction and wants to evaluate a distinctive sans-serif wordmark and H1. The revised prototype uses Bricolage Grotesque for this treatment with Baskervville for the main editorial text.
+- The owner generally likes the proposed visual direction and requested a distinctive sans-serif wordmark and H1.
 - Tom shortlisted Asul and Manrope for titles and requested six additional regular-width options, including Barlow. For editorial text, Tom shortlisted Source Serif 4, Newsreader, Libre Caslon Text and Lora.
+- Tom approved standard-width Barlow and Lora as the final typeface pairing. See the [selection recorded on the design ticket](https://github.com/klenwell/minwell/issues/9#issuecomment-7876217402).
 - Tom identified the exact White Rabbit illustration in Project Gutenberg (image 2).
 - Use [klenwell@gmail.com](mailto:klenwell@gmail.com) as the primary public contact route; retain the LinkedIn profile as an additional link. This is the contact email listed on Tom’s Recruiters wiki.
 
 ## Decisions for owner review
 
-- Approve or revise the overall visual direction, typography, colors, homepage and About compositions, and the proposed copy in the prototype.
-- Select the display and editorial typefaces using the interactive comparison.
+- Approve or revise the overall visual direction, colors, homepage and About compositions, and the proposed copy in the prototype.
 - Provide or identify the LinkedIn portrait to publish and approve its presentation. The prototype currently reserves its place.
 - Confirm whether the initial site links to LinkedIn for the résumé/profile, the [résumé document linked from the Recruiters wiki](https://docs.google.com/document/d/17uj7e9-M1CYo4t6z4yot6Nfr35Pnx946wv0_cV2QE-M), or an owner-approved existing résumé PDF ahead of the Professional launch epic.
 
