@@ -301,23 +301,6 @@ ul.inline-links {
   margin: 1.15rem 0 0;
 }
 
-.portrait-placeholder {
-  display: grid;
-  align-content: center;
-  gap: 0.3rem;
-  aspect-ratio: 4 / 5;
-  padding: 1rem;
-  border: 1px solid var(--rule);
-  background: var(--inset);
-  color: var(--muted);
-  text-align: center;
-}
-
-.portrait-placeholder small {
-  font-family: var(--sans);
-  font-size: 0.8rem;
-}
-
 .career-section > h2 {
   margin-bottom: 2rem;
 }
@@ -458,15 +441,5 @@ ul.inline-links {
 
   .introduction .actions {
     margin-top: 1rem;
-  }
-
-  .portrait-placeholder {
-    padding: 0.3rem;
-    font-size: 0.82rem;
-    line-height: 1.3;
-  }
-
-  .portrait-placeholder small {
-    font-size: 0.65rem;
   }
 }
