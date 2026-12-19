@@ -170,7 +170,7 @@ The step issue's Testing Instructions are the owner-facing QA checklist. Link to
 4. Map automatically testable criteria to meaningful tests and manual criteria to QA checklist items. Inspect changed tests against the testing guide. For a bug, verify the added test fails without the fix for the expected reason and passes with it. For logic-heavy changes, temporarily break implemented business rules and verify the relevant tests catch the changes, restoring the original code afterward.
 5. Check the actual CI result on the reviewed head. CI failures block approval. Record missing or pending CI checks and any local checks run. Avoid redundant full-suite runs when CI already covers the same commit; run focused probes for checks CI cannot establish.
 6. Verify the PR's closing issue, milestone, testing instructions and reported results. Recheck the head commit immediately before posting a review, reviewing any intervening changes.
-7. Summarize the verdict, acceptance criteria, tests and concrete findings. For a review requested by the owner, post it on the PR with line-level comments where useful. Use a comment review when GitHub prevents approval from the account that opened the PR. The owner reviews the evidence and decides when to merge.
+7. The owner runs the `pr-review` skill with a separate agent after the developer's QA handoff. The reviewer summarizes the verdict, acceptance criteria, tests and concrete findings and posts the review on the PR with line-level comments where useful. Use a comment review when GitHub prevents approval from the account that opened the PR. The owner reviews the evidence and decides when to merge.
 
 The review body follows this format.
 
