@@ -16,6 +16,7 @@ The prototype is a pair of static, responsive HTML pages for reviewing the desig
 
 - [Homepage prototype](http://localhost:5175/docs/design/prototype/index.html)
 - [About prototype](http://localhost:5175/docs/design/prototype/about.html)
+- [Typeface comparison](http://localhost:5175/docs/design/prototype/typefaces.html)
 
 The [prototype homepage](design/prototype/index.html), [About page](design/prototype/about.html) and [stylesheet](design/prototype/styles.css) are checked in with the proposed typography and artwork. The portrait location is represented by a placeholder pending the owner's approved photo. Navigation in the prototype lets the owner move between both pages and inspect the contact and project sections.
 
@@ -38,6 +39,17 @@ The homepage should lead with Tom as a person and engineering professional. The 
 ## Visual system
 
 ### Type
+
+The [typeface comparison](design/prototype/typefaces.html) presents four alternatives for each of the two primary type roles, using actual homepage text. Select a display and editorial family to preview any of the sixteen pairings with the White Rabbit illustration. The initial selection matches the current prototype.
+
+| Wordmark and H1     | Editorial headings and body |
+| ------------------- | --------------------------- |
+| Bricolage Grotesque | Baskervville                |
+| Instrument Sans     | Crimson Pro                 |
+| Space Grotesk       | Source Serif 4              |
+| Archivo Narrow      | Cormorant Garamond          |
+
+The additional comparison fonts are sourced from the [Google Fonts repository](https://github.com/google/fonts/tree/main/ofl). The WOFF2 files and their individual SIL Open Font Licenses are stored in [typeface-samples](design/prototype/typeface-samples/). The selected pairing will be included in the site implementation after owner review.
 
 - **Bricolage Grotesque** for the wordmark and each page’s H1, with a distinctive contemporary sans-serif character, medium-heavy weight and tight editorial tracking. The prototype self-hosts the variable font from the [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque) under the included [SIL Open Font License](design/prototype/assets/Bricolage-Grotesque-OFL.txt).
 - **Baskervville**, a modern interpretation of Baskerville, for section headings, body text, subtitles and italic captions. Use its regular and italic variable fonts, weights 400–700. Fallbacks are Georgia and Times New Roman. The prototype self-hosts WOFF2 font files from the [Google Fonts Baskervville source](https://github.com/google/fonts/tree/main/ofl/baskervville) under the included [SIL Open Font License](design/prototype/assets/Baskervville-OFL.txt).
@@ -89,6 +101,7 @@ Test the rendered headings, explicit page navigation, professional and project l
 ## Decisions for owner review
 
 - Approve or revise the overall visual direction, typography, colors, homepage and About compositions, and the proposed copy in the prototype.
+- Select the display and editorial typefaces using the interactive comparison.
 - Provide or identify the LinkedIn portrait to publish and approve its presentation. The prototype currently reserves its place.
 - Confirm whether the initial site links to LinkedIn for the résumé/profile, the [résumé document linked from the Recruiters wiki](https://docs.google.com/document/d/17uj7e9-M1CYo4t6z4yot6Nfr35Pnx946wv0_cV2QE-M), or an owner-approved existing résumé PDF ahead of the Professional launch epic.
 
