@@ -41,12 +41,12 @@ describe('ProjectCard', () => {
 
 ## Test layers
 
-| Layer | Verification |
-| --- | --- |
-| Pure logic | Vitest in Node, covering meaningful inputs and outputs. |
-| React UI | Vitest with React's rendered output for content, links, semantics and state-driven rendering. Add browser test dependencies when a flow warrants them. |
-| Interaction and appearance | Owner-facing QA checklist on the issue, covering keyboard, focus, resizing, visual layout and navigation when applicable. |
-| Build and configuration | Type checking, lint, formatting, tests and production build in CI. Verify the preview and any changed deployment or Project configuration through its normal interface. |
+| Layer                      | Verification                                                                                                                                                            |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pure logic                 | Vitest in Node, covering meaningful inputs and outputs.                                                                                                                 |
+| React UI                   | Vitest with React's rendered output for content, links, semantics and state-driven rendering. Add browser test dependencies when a flow warrants them.                  |
+| Interaction and appearance | Owner-facing QA checklist on the issue, covering keyboard, focus, resizing, visual layout and navigation when applicable.                                               |
+| Build and configuration    | Type checking, lint, formatting, tests and production build in CI. Verify the preview and any changed deployment or Project configuration through its normal interface. |
 
 ## Coverage and bug fixes
 
@@ -55,4 +55,4 @@ describe('ProjectCard', () => {
 - Tests should catch the behavior they claim to cover. Inspect the assertions and avoid tests that only confirm mocks were called or that code ran.
 - Run the relevant tests while developing, then the project's quality checks before opening a PR. Use the [PR review procedure](workflow.md#pr-review) for coverage and correctness review.
 
-The Foundation scaffold step will establish the actual test commands and CI workflow. Once they exist, document the verified commands in [AGENTS.md](../AGENTS.md).
+Run `npm test` for the complete Vitest suite or `npm run test:watch` during development. See the full quality-check commands in [AGENTS.md](../AGENTS.md#environment-and-commands).
