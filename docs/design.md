@@ -40,14 +40,18 @@ The homepage should lead with Tom as a person and engineering professional. The 
 
 ### Type
 
-The [typeface comparison](design/prototype/typefaces.html) presents four alternatives for each of the two primary type roles, using actual homepage text. Select a display and editorial family to preview any of the sixteen pairings with the White Rabbit illustration. The initial selection matches the current prototype.
+The [typeface comparison](design/prototype/typefaces.html) presents eight alternatives for each of the two primary type roles, using actual homepage text. Select a display and editorial family to preview any of the sixty-four pairings with the White Rabbit illustration. The initial selection matches the current prototype.
 
-| Wordmark and H1     | Editorial headings and body |
-| ------------------- | --------------------------- |
-| Bricolage Grotesque | Baskervville                |
-| Instrument Sans     | Crimson Pro                 |
-| Space Grotesk       | Source Serif 4              |
-| Archivo Narrow      | Cormorant Garamond          |
+| Wordmark and H1       | Editorial headings and body |
+| --------------------- | --------------------------- |
+| Bricolage Grotesque   | Baskervville                |
+| Instrument Sans       | Crimson Pro                 |
+| Space Grotesk         | Source Serif 4              |
+| Archivo Narrow        | Cormorant Garamond          |
+| Asul                  | Newsreader                  |
+| Fahkwang              | Libre Caslon Text           |
+| Manrope               | Lora                        |
+| Barlow Semi Condensed | Spectral                    |
 
 The additional comparison fonts are sourced from the [Google Fonts repository](https://github.com/google/fonts/tree/main/ofl). The WOFF2 files and their individual SIL Open Font Licenses are stored in [typeface-samples](design/prototype/typeface-samples/). The selected pairing will be included in the site implementation after owner review.
 

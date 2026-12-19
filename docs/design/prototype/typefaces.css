@@ -71,6 +71,118 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Asul';
+  src: url('typeface-samples/asul-regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Asul';
+  src: url('typeface-samples/asul-bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fahkwang';
+  src: url('typeface-samples/fahkwang-semibold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('typeface-samples/manrope.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  src: url('typeface-samples/barlow-semi-condensed-semibold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('typeface-samples/newsreader.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('typeface-samples/newsreader-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Text';
+  src: url('typeface-samples/libre-caslon-text.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Text';
+  src: url('typeface-samples/libre-caslon-text-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('typeface-samples/lora.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('typeface-samples/lora-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('typeface-samples/spectral-regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('typeface-samples/spectral-medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('typeface-samples/spectral-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
 .typeface-review {
   padding-top: 2.75rem;
 }
@@ -236,6 +348,38 @@
 
 .cormorant {
   --specimen-font: 'Cormorant Garamond';
+}
+
+.asul {
+  --specimen-font: 'Asul';
+}
+
+.fahkwang {
+  --specimen-font: 'Fahkwang';
+}
+
+.manrope {
+  --specimen-font: 'Manrope';
+}
+
+.barlow-semi-condensed {
+  --specimen-font: 'Barlow Semi Condensed';
+}
+
+.newsreader {
+  --specimen-font: 'Newsreader';
+}
+
+.libre-caslon-text {
+  --specimen-font: 'Libre Caslon Text';
+}
+
+.lora {
+  --specimen-font: 'Lora';
+}
+
+.spectral {
+  --specimen-font: 'Spectral';
 }
 
 .display-specimen .sample-wordmark,
