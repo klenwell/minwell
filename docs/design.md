@@ -26,7 +26,7 @@ The [prototype homepage](design/prototype/index.html), [About page](design/proto
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Masthead                       | Minwell Consulting wordmark, plus Home, About, Projects, and Contact links.                                                                                                                                                       |
 | Home (`/`)                     | Tom's name, hands-on engineering leadership identity, short first-person introduction, availability, contact and résumé links, and the White Rabbit illustration.                                                                 |
-| Recent projects (`/#projects`) | Scrumbop, Primetime, and Minwell with compact project icons, concise descriptions, and links to their public destinations.                                                                                                        |
+| Recent projects (`/#projects`) | Scrumbop, Primetime Mine, and Minwell with compact project icons, concise descriptions, and links to their public destinations.                                                                                                   |
 | How I work                     | A short explanation of the owner's AI-assisted development process with links to the original pitch, Project, and a representative step PR.                                                                                       |
 | Work with me (`/#contact`)     | Availability for full-time engineering leadership and modest consulting, contracting, and part-time work, with the approved contact route.                                                                                        |
 | About (`/about/`)              | The owner-supplied portrait, more personal introduction, English literature and creative-writing background, and concrete career highlights at Doxo and FormulaFolios. Include links to the approved résumé and LinkedIn profile. |
@@ -78,7 +78,7 @@ The [live Style Guide](http://localhost:5175/style/) reads the palette values fr
 | White Rabbit | The owner's specified John Tenniel black-and-white illustration of the White Rabbit checking his watch, from [Project Gutenberg's Tenniel illustrations, image 2](https://www.gutenberg.org/files/114/114-h/114-h.htm#alice02). Use the original public-domain illustration with a restrained printed-plate frame against the paper background, a caption identifying John Tenniel, and descriptive alt text. |
 | Portrait     | Use the [owner-supplied photograph](design/prototype/assets/tom-atwell.jpg), provided for the About page. The public JPEG preserves the original image proportions and pixels with embedded metadata removed. Display it in the same fine printed-plate frame used for the illustration. The caption reads “Tom getting mogged by Archie,” and the alt text identifies Tom and his cat.                       |
 
-The two visuals are the principal images of the initial site. The Scrumbop and Primetime project icons use the existing favicon SVG files from their owner-maintained project repositories. Minwell uses a compact rendering of the approved White Rabbit artwork. Include project screenshots only where the owner approves them and they add meaningful information. Store approved image and font assets locally for reliable delivery and document their sources. Preserve image proportions and avoid decorative images that distract from the professional content.
+The two visuals are the principal images of the initial site. The Scrumbop and Primetime Mine project icons use the existing favicon SVG files from their owner-maintained project repositories. Minwell uses a compact rendering of the approved White Rabbit artwork. Include project screenshots only where the owner approves them and they add meaningful information. Store approved image and font assets locally for reliable delivery and document their sources. Preserve image proportions and avoid decorative images that distract from the professional content.
 
 The production homepage and About page use copies of the approved illustration, portrait, project icons, and fonts in [`public/assets/`](../public/assets/), including both font licenses. The prototype retains its original assets as a record of the approved design.
 
@@ -104,6 +104,7 @@ Test the rendered headings, explicit page navigation, professional and project l
 
 - Tom approved the public live style guide at `/style/` with a link in the shared footer in [#16](https://github.com/klenwell/minwell/issues/16).
 - Tom requested the final [Primetime](https://github.com/klenwell/minwell/pull/17#discussion_r4994416735) and [Work with me](https://github.com/klenwell/minwell/pull/17#discussion_r4994428535) copy refinements. These are incorporated in the homepage, tests, and prototype in #16.
+- Tom requested the full name Primetime Mine on the project card to match the PM logo.
 
 ## Decisions for owner review
 

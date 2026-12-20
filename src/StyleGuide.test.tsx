@@ -117,12 +117,12 @@ describe('Style Guide', () => {
     expect(markup).toContain('<figcaption>Tom getting mogged by Archie</figcaption>');
   });
 
-  it('renders the project cards with the revised Primetime description', () => {
+  it('renders the project cards with the revised Primetime Mine description', () => {
     const markup = renderToStaticMarkup(<StyleGuide palette={palette} />);
 
     expect(markup).toContain('<h2>Recent projects</h2>');
     expect(markup).toContain('>Scrumbop</a>');
-    expect(markup).toContain('>Primetime</a>');
+    expect(markup).toContain('>Primetime Mine</a>');
     expect(markup).toContain('>Minwell</a>');
     expect(markup).toContain(
       'A quixotic campaign to revive primetime television. Build and share your own weekly TV schedule.',

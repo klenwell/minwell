@@ -51,7 +51,7 @@ describe('Homepage', () => {
       description: 'Scrumbop is a casual sports simulation for people too busy for real sports.',
     },
     {
-      name: 'Primetime',
+      name: 'Primetime Mine',
       href: 'https://primetimemine.com/',
       icon: '/assets/primetime-favicon.svg',
       description:
