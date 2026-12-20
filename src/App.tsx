@@ -35,7 +35,7 @@ export function App() {
             width="320"
             height="480"
           />
-          <figcaption>The White Rabbit, illustrated by John Tenniel.</figcaption>
+          <figcaption>The White Rabbit, illustrated by John Tenniel</figcaption>
         </figure>
       </section>
 

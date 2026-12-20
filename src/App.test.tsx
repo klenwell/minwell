@@ -26,7 +26,7 @@ describe('Homepage', () => {
       '<img src="/assets/white-rabbit.gif" alt="The White Rabbit in a waistcoat, checking a pocket watch, illustrated by John Tenniel"',
     );
     expect(markup).toContain(
-      '<figcaption>The White Rabbit, illustrated by John Tenniel.</figcaption>',
+      '<figcaption>The White Rabbit, illustrated by John Tenniel</figcaption>',
     );
   });
 

@@ -65,6 +65,11 @@ a:focus-visible {
   outline-offset: 4px;
 }
 
+#contact:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.5rem;
+}
+
 .page {
   max-width: 73rem;
   margin-inline: auto;
