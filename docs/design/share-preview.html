@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minwell Consulting link preview</title>
+    <link rel="stylesheet" href="../../src/styles.css" />
+    <style>
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+
+      .page {
+        max-width: none;
+        padding-inline: 60px;
+      }
+
+      .masthead {
+        padding-block: 36px 22px;
+      }
+
+      .wordmark {
+        font-size: 2rem;
+      }
+
+      .introduction {
+        grid-template-columns: minmax(0, 1.65fr) minmax(0, 0.85fr);
+        gap: 64px;
+        padding-block: 36px 0;
+      }
+
+      .introduction h1 {
+        font-size: 4.5rem;
+      }
+
+      .illustration {
+        max-width: 230px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="masthead">
+        <span class="wordmark">Minwell Consulting</span>
+        <span>minwell.org</span>
+      </header>
+      <main class="introduction">
+        <div>
+          <h1>Tom Atwell</h1>
+          <p class="subtitle">Hands-on engineering leader</p>
+          <p class="lead">
+            I’m a software manager and product engineer with nearly two decades of industry
+            experience.
+          </p>
+        </div>
+        <figure class="illustration">
+          <img
+            src="/assets/white-rabbit.gif"
+            alt="The White Rabbit checking a pocket watch, illustrated by John Tenniel"
+            width="320"
+            height="480"
+          />
+          <figcaption>The White Rabbit, illustrated by John Tenniel</figcaption>
+        </figure>
+      </main>
+    </div>
+  </body>
+</html>

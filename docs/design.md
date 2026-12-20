@@ -82,6 +82,8 @@ The two visuals are the principal images of the initial site. The Scrumbop and P
 
 The production homepage and About page use copies of the approved illustration, portrait, project icons, and fonts in [`public/assets/`](../public/assets/), including both font licenses. The prototype retains its original assets as a record of the approved design.
 
+The proposed [link-preview image](../public/assets/share-preview.png) uses the approved wordmark, typefaces, introduction, palette, and White Rabbit illustration. Its [HTML specimen](design/share-preview.html) is rendered at 1200 by 630 pixels and can be recaptured from the local development server at that size. The site's static HTML uses the image alongside the page-specific titles, descriptions, and canonical URLs.
+
 ## Implementation approach
 
 Use the existing React, TypeScript and Vite foundation. The static multi-page build has entries for `/`, `/about/`, and `/style/`, allowing each path to work when opened directly or refreshed on GitHub Pages. Share the masthead, footer and styling between pages. Use ordinary links for page navigation and section anchors. Open external web links in a new tab using `target="_blank"` and `rel="noopener noreferrer"`. Keep the site static, with the owner-approved profile, résumé, and contact links. On the About page, place the LinkedIn profile action before the résumé link. On the homepage, the contact section presents LinkedIn as the first, primary action, followed by the email address.
