@@ -77,6 +77,8 @@ Computed contrast ratios are 14.08:1 for ink on paper, 6.50:1 for muted text on 
 
 The two visuals are the principal images of the initial site. The Scrumbop and Primetime project icons use the existing favicon SVG files from their owner-maintained project repositories. Minwell uses a compact rendering of the approved White Rabbit artwork. Include project screenshots only where the owner approves them and they add meaningful information. Store approved image and font assets locally for reliable delivery and document their sources. Preserve image proportions and avoid decorative images that distract from the professional content.
 
+The production homepage and About page use copies of the approved illustration, portrait, and fonts in [`public/assets/`](../public/assets/), including both font licenses. The prototype retains its original assets as a record of the approved design.
+
 ## Implementation approach
 
 Use the existing React, TypeScript and Vite foundation. A static multi-page build with entries for `/` and `/about/` is the proposed approach, allowing both paths to work when opened directly or refreshed on GitHub Pages. Share the masthead, footer and styling between pages. Use ordinary links for page navigation and section anchors. Open external web links in a new tab using `target="_blank"` and `rel="noopener noreferrer"`. Keep the site static, with the owner-approved profile, résumé, and contact links. On the About page, place the LinkedIn profile action before the résumé link. On the homepage, the contact section presents LinkedIn as the first, primary action, followed by the email address.
