@@ -9,12 +9,12 @@ const projects = [
     description: 'Scrumbop is a casual sports simulation for people too busy for real sports.',
   },
   {
-    name: 'Primetime',
+    name: 'Primetime Mine',
     href: 'https://primetimemine.com/',
     icon: '/assets/primetime-favicon.svg',
     iconClassName: 'project-icon',
     description:
-      'A quixotic effort to revive primetime television. Build and share your own weekly TV schedule.',
+      'A quixotic campaign to revive primetime television. Build and share your own weekly TV schedule.',
   },
   {
     name: 'Minwell',

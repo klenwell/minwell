@@ -1,6 +1,7 @@
 import { ExternalLink, SiteLayout } from './SiteLayout';
 import { linkedIn, resume, email } from './links';
 import { RecentProjects } from './RecentProjects';
+import { WhiteRabbitIllustration } from './ImageFigures';
 
 export function App() {
   return (
@@ -29,15 +30,7 @@ export function App() {
             <ExternalLink href={resume}>View résumé</ExternalLink>
           </div>
         </div>
-        <figure className="illustration">
-          <img
-            src="/assets/white-rabbit.gif"
-            alt="The White Rabbit in a waistcoat, checking a pocket watch, illustrated by John Tenniel"
-            width="320"
-            height="480"
-          />
-          <figcaption>The White Rabbit, illustrated by John Tenniel</figcaption>
-        </figure>
+        <WhiteRabbitIllustration />
       </section>
 
       <RecentProjects />
@@ -87,8 +80,8 @@ export function App() {
         <div>
           <p>
             I’m looking for my next full-time engineering leadership role. I’m also open to
-            consulting, contract, and part-time work, particularly web development, engineering
-            practices, and practical AI-assisted workflows.
+            consulting, contract, and part-time work, particularly web application development and
+            practical AI-assisted workflows.
           </p>
           <p>I’m always happy to talk about what I’m doing and what I’ve learned.</p>
           <div className="actions">

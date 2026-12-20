@@ -51,11 +51,11 @@ describe('Homepage', () => {
       description: 'Scrumbop is a casual sports simulation for people too busy for real sports.',
     },
     {
-      name: 'Primetime',
+      name: 'Primetime Mine',
       href: 'https://primetimemine.com/',
       icon: '/assets/primetime-favicon.svg',
       description:
-        'A quixotic effort to revive primetime television. Build and share your own weekly TV schedule.',
+        'A quixotic campaign to revive primetime television. Build and share your own weekly TV schedule.',
     },
     {
       name: 'Minwell',
@@ -115,7 +115,7 @@ describe('Homepage', () => {
 
     expect(markup).toContain('<h2>Work with me</h2>');
     expect(markup).toContain(
-      'I’m looking for my next full-time engineering leadership role. I’m also open to consulting, contract, and part-time work, particularly web development, engineering practices, and practical AI-assisted workflows.',
+      'I’m looking for my next full-time engineering leadership role. I’m also open to consulting, contract, and part-time work, particularly web application development and practical AI-assisted workflows.',
     );
   });
 

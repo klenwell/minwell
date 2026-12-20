@@ -26,11 +26,12 @@ The [prototype homepage](design/prototype/index.html), [About page](design/proto
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Masthead                       | Minwell Consulting wordmark, plus Home, About, Projects, and Contact links.                                                                                                                                                       |
 | Home (`/`)                     | Tom's name, hands-on engineering leadership identity, short first-person introduction, availability, contact and résumé links, and the White Rabbit illustration.                                                                 |
-| Recent projects (`/#projects`) | Scrumbop, Primetime, and Minwell with compact project icons, concise descriptions, and links to their public destinations.                                                                                                        |
+| Recent projects (`/#projects`) | Scrumbop, Primetime Mine, and Minwell with compact project icons, concise descriptions, and links to their public destinations.                                                                                                   |
 | How I work                     | A short explanation of the owner's AI-assisted development process with links to the original pitch, Project, and a representative step PR.                                                                                       |
 | Work with me (`/#contact`)     | Availability for full-time engineering leadership and modest consulting, contracting, and part-time work, with the approved contact route.                                                                                        |
 | About (`/about/`)              | The owner-supplied portrait, more personal introduction, English literature and creative-writing background, and concrete career highlights at Doxo and FormulaFolios. Include links to the approved résumé and LinkedIn profile. |
-| Footer                         | The Minwell identity and links to the public GitHub and LinkedIn profiles.                                                                                                                                                        |
+| Style Guide (`/style/`)        | A live reference for the actual color palette, text contrast, type treatments, spacing, images, links, and shared project cards.                                                                                                  |
+| Footer                         | The Minwell identity and links to the public GitHub and LinkedIn profiles and Style Guide.                                                                                                                                        |
 
 The prototype contains the complete proposed copy for both pages. Tom’s [Recruiters wiki](https://wiki.klenwell.com/view/Recruiters) is a reference for his preferred direct language about building teams, improving development, and being contacted by email. The website’s availability and career information follow the approved launch milestone and the current job-search direction. In particular, the About page draws on the career outcomes agreed in the milestone, including Tom's management of the fully remote Doxo Platform API team and its AI-first transition, and the engineering organization he built at FormulaFolios. The projects and consulting section keeps the independent projects and practical experience central to the story.
 
@@ -45,7 +46,7 @@ Tom approved **Barlow and Lora** after reviewing the [interactive typeface compa
 - **Barlow** (standard width, semibold 600) for the wordmark and each page’s H1. The [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/barlow) is self-hosted as WOFF2 with its [SIL Open Font License](design/prototype/assets/barlow-OFL.txt).
 - **Lora** for section headings, body text, subtitles, and italic captions. Use the regular and italic variable fonts, weights 400–700, with Georgia and Times New Roman as fallbacks. The [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/lora) is self-hosted as WOFF2 with its [SIL Open Font License](design/prototype/assets/lora-OFL.txt).
 - **System sans-serif** for navigation, links used as buttons, dates, and utility text. This distinction keeps long passages comfortable while making navigation easily identifiable.
-- The primary heading uses 5vw with a minimum of 36 px and a maximum of 72 px, section titles 34 to 42 px, body text 18 px, introductory paragraphs 20 px, and navigation and small labels about 14 px. Base text line height is 1.65, with tighter display headings. Limit longer prose to roughly 55–62 characters per line.
+- Type sizes use rem relative to the root font size, with viewport-based scaling within rem bounds for fluid headings. The primary heading uses `clamp(2.25rem, 5vw, 4.5rem)`, section titles `clamp(2.15rem, 3.5vw, 2.65rem)`, body text 1.125 rem, introductory paragraphs 1.125–1.25 rem, and navigation and utility text 0.8–0.9 rem. Base text line height is 1.65, with tighter display headings. Limit longer prose to roughly 55–62 characters per line.
 
 ### Palette
 
@@ -59,6 +60,8 @@ Tom approved **Barlow and Lora** after reviewing the [interactive typeface compa
 | Inset  | `#eee9dd` | A restrained neutral surface for a photo or supplementary content. |
 
 Computed contrast ratios are 14.08:1 for ink on paper, 6.50:1 for muted text on paper, 8.22:1 for accent and paper, and 5.55:1 for muted text on the inset surface. Text uses these combinations, and the decorative rules carry no information on their own.
+
+The [live Style Guide](http://localhost:5175/style/) reads the palette values from the production CSS and calculates the contrast ratios for these foreground and background combinations. It renders the production type styles, image figures, and project section as live specimens.
 
 ### Composition and responsive behavior
 
@@ -75,13 +78,13 @@ Computed contrast ratios are 14.08:1 for ink on paper, 6.50:1 for muted text on 
 | White Rabbit | The owner's specified John Tenniel black-and-white illustration of the White Rabbit checking his watch, from [Project Gutenberg's Tenniel illustrations, image 2](https://www.gutenberg.org/files/114/114-h/114-h.htm#alice02). Use the original public-domain illustration with a restrained printed-plate frame against the paper background, a caption identifying John Tenniel, and descriptive alt text. |
 | Portrait     | Use the [owner-supplied photograph](design/prototype/assets/tom-atwell.jpg), provided for the About page. The public JPEG preserves the original image proportions and pixels with embedded metadata removed. Display it in the same fine printed-plate frame used for the illustration. The caption reads “Tom getting mogged by Archie,” and the alt text identifies Tom and his cat.                       |
 
-The two visuals are the principal images of the initial site. The Scrumbop and Primetime project icons use the existing favicon SVG files from their owner-maintained project repositories. Minwell uses a compact rendering of the approved White Rabbit artwork. Include project screenshots only where the owner approves them and they add meaningful information. Store approved image and font assets locally for reliable delivery and document their sources. Preserve image proportions and avoid decorative images that distract from the professional content.
+The two visuals are the principal images of the initial site. The Scrumbop and Primetime Mine project icons use the existing favicon SVG files from their owner-maintained project repositories. Minwell uses a compact rendering of the approved White Rabbit artwork. Include project screenshots only where the owner approves them and they add meaningful information. Store approved image and font assets locally for reliable delivery and document their sources. Preserve image proportions and avoid decorative images that distract from the professional content.
 
 The production homepage and About page use copies of the approved illustration, portrait, project icons, and fonts in [`public/assets/`](../public/assets/), including both font licenses. The prototype retains its original assets as a record of the approved design.
 
 ## Implementation approach
 
-Use the existing React, TypeScript and Vite foundation. A static multi-page build with entries for `/` and `/about/` is the proposed approach, allowing both paths to work when opened directly or refreshed on GitHub Pages. Share the masthead, footer and styling between pages. Use ordinary links for page navigation and section anchors. Open external web links in a new tab using `target="_blank"` and `rel="noopener noreferrer"`. Keep the site static, with the owner-approved profile, résumé, and contact links. On the About page, place the LinkedIn profile action before the résumé link. On the homepage, the contact section presents LinkedIn as the first, primary action, followed by the email address.
+Use the existing React, TypeScript and Vite foundation. The static multi-page build has entries for `/`, `/about/`, and `/style/`, allowing each path to work when opened directly or refreshed on GitHub Pages. Share the masthead, footer and styling between pages. Use ordinary links for page navigation and section anchors. Open external web links in a new tab using `target="_blank"` and `rel="noopener noreferrer"`. Keep the site static, with the owner-approved profile, résumé, and contact links. On the About page, place the LinkedIn profile action before the résumé link. On the homepage, the contact section presents LinkedIn as the first, primary action, followed by the email address.
 
 Test the rendered headings, explicit page navigation, professional and project links, and meaningful accessibility attributes. Check the actual dev and production builds in a browser at desktop and mobile widths. Verify image assets, text contrast, keyboard focus, anchor navigation, direct About visits and refreshes, site metadata, and contact links. Add the project and consulting sections in the succeeding story once the core pages are working. The production deployment and custom domain are covered by the Publish website task.
 
@@ -96,6 +99,12 @@ Test the rendered headings, explicit page navigation, professional and project l
 - In [PR #14](https://github.com/klenwell/minwell/pull/14), Tom provided final copy edits for the About caption, the Doxo career paragraph, and the development-methodology sentence, and requested LinkedIn as the homepage’s primary contact action.
 - Tom identified the exact White Rabbit illustration in Project Gutenberg (image 2).
 - Use [klenwell@gmail.com](mailto:klenwell@gmail.com) and the LinkedIn profile as the public contact routes. Tom requested LinkedIn as the primary homepage contact action in the PR review. This is the contact email listed on Tom’s Recruiters wiki.
+
+## Owner decisions (2026-12-20)
+
+- Tom approved the public live style guide at `/style/` with a link in the shared footer in [#16](https://github.com/klenwell/minwell/issues/16).
+- Tom requested the final [Primetime](https://github.com/klenwell/minwell/pull/17#discussion_r4994416735) and [Work with me](https://github.com/klenwell/minwell/pull/17#discussion_r4994428535) copy refinements. These are incorporated in the homepage, tests, and prototype in #16.
+- Tom requested the full name Primetime Mine on the project card to match the PM logo.
 
 ## Decisions for owner review
 
