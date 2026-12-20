@@ -51,6 +51,12 @@ describe('About page', () => {
     expect(markup).toContain('<a href="/#contact">Get in touch ');
   });
 
+  it('invites visitors to explore recent projects from the contact section', () => {
+    const markup = renderToStaticMarkup(<About />);
+
+    expect(markup).toContain('Explore my <a href="/#projects">recent projects</a>,');
+  });
+
   it('provides a direct email contact action', () => {
     const markup = renderToStaticMarkup(<About />);
 

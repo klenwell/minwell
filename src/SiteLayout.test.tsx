@@ -24,6 +24,13 @@ describe.each([
     expect(markup).toContain('<main id="main" tabindex="-1">');
   });
 
+  it('links to the recent projects section from the main navigation', () => {
+    const markup = renderToStaticMarkup(<Component />);
+    const navigation = /<nav aria-label="Main navigation">.*<\/nav>/.exec(markup)?.[0];
+
+    expect(navigation).toContain('<a href="/#projects">Projects</a>');
+  });
+
   it('links to the approved résumé', () => {
     const markup = renderToStaticMarkup(<Component />);
 

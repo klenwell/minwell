@@ -65,6 +65,7 @@ a:focus-visible {
   outline-offset: 4px;
 }
 
+#projects:focus,
 #contact:focus {
   outline: 2px solid var(--accent);
   outline-offset: 0.5rem;
@@ -253,6 +254,41 @@ figcaption {
   border-top: 1px solid var(--rule);
 }
 
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem 2.75rem;
+  margin-top: 2rem;
+}
+
+.projects article {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.projects h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--ink);
+}
+
+.project-icon {
+  display: block;
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: contain;
+}
+
+.rabbit-icon {
+  mix-blend-mode: multiply;
+}
+
+.projects p {
+  margin-top: 0.6rem;
+}
+
 .split-section {
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr);
@@ -280,6 +316,10 @@ figcaption {
   list-style: none;
   font-family: var(--sans);
   font-size: 0.9rem;
+}
+
+ul.inline-links {
+  margin: 1.15rem 0 0;
 }
 
 .career-section > h2 {
@@ -337,7 +377,8 @@ figcaption {
 
   .introduction,
   .split-section,
-  .career-entry {
+  .career-entry,
+  .projects {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -350,6 +391,10 @@ figcaption {
   .portrait {
     max-width: 13.5rem;
     justify-self: start;
+  }
+
+  .projects {
+    gap: 1.25rem;
   }
 
   .career-entry {

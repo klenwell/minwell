@@ -77,7 +77,7 @@ Computed contrast ratios are 14.08:1 for ink on paper, 6.50:1 for muted text on 
 
 The two visuals are the principal images of the initial site. The Scrumbop and Primetime project icons use the existing favicon SVG files from their owner-maintained project repositories. Minwell uses a compact rendering of the approved White Rabbit artwork. Include project screenshots only where the owner approves them and they add meaningful information. Store approved image and font assets locally for reliable delivery and document their sources. Preserve image proportions and avoid decorative images that distract from the professional content.
 
-The production homepage and About page use copies of the approved illustration, portrait, and fonts in [`public/assets/`](../public/assets/), including both font licenses. The prototype retains its original assets as a record of the approved design.
+The production homepage and About page use copies of the approved illustration, portrait, project icons, and fonts in [`public/assets/`](../public/assets/), including both font licenses. The prototype retains its original assets as a record of the approved design.
 
 ## Implementation approach
 
