@@ -14,7 +14,7 @@ const projects = [
     icon: '/assets/primetime-favicon.svg',
     iconClassName: 'project-icon',
     description:
-      'A quixotic effort to revive primetime television. Build and share your own weekly TV schedule.',
+      'A quixotic campaign to revive primetime television. Build and share your own weekly TV schedule.',
   },
   {
     name: 'Minwell',

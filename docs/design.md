@@ -30,7 +30,8 @@ The [prototype homepage](design/prototype/index.html), [About page](design/proto
 | How I work                     | A short explanation of the owner's AI-assisted development process with links to the original pitch, Project, and a representative step PR.                                                                                       |
 | Work with me (`/#contact`)     | Availability for full-time engineering leadership and modest consulting, contracting, and part-time work, with the approved contact route.                                                                                        |
 | About (`/about/`)              | The owner-supplied portrait, more personal introduction, English literature and creative-writing background, and concrete career highlights at Doxo and FormulaFolios. Include links to the approved résumé and LinkedIn profile. |
-| Footer                         | The Minwell identity and links to the public GitHub and LinkedIn profiles.                                                                                                                                                        |
+| Style Guide (`/style/`)        | A live reference for the actual color palette, text contrast, type treatments, spacing, images, links, and shared project cards.                                                                                                  |
+| Footer                         | The Minwell identity and links to the public GitHub and LinkedIn profiles and Style Guide.                                                                                                                                        |
 
 The prototype contains the complete proposed copy for both pages. Tom’s [Recruiters wiki](https://wiki.klenwell.com/view/Recruiters) is a reference for his preferred direct language about building teams, improving development, and being contacted by email. The website’s availability and career information follow the approved launch milestone and the current job-search direction. In particular, the About page draws on the career outcomes agreed in the milestone, including Tom's management of the fully remote Doxo Platform API team and its AI-first transition, and the engineering organization he built at FormulaFolios. The projects and consulting section keeps the independent projects and practical experience central to the story.
 
@@ -60,6 +61,8 @@ Tom approved **Barlow and Lora** after reviewing the [interactive typeface compa
 
 Computed contrast ratios are 14.08:1 for ink on paper, 6.50:1 for muted text on paper, 8.22:1 for accent and paper, and 5.55:1 for muted text on the inset surface. Text uses these combinations, and the decorative rules carry no information on their own.
 
+The [live Style Guide](http://localhost:5175/style/) reads the palette values from the production CSS and calculates the contrast ratios for these foreground and background combinations. It renders the production type styles, image figures, and project section as live specimens.
+
 ### Composition and responsive behavior
 
 - An editorial masthead, simple navigation and a single fine horizontal rule establish the identity. Keep the page surface quiet, with ample whitespace, thin rules, square or barely rounded edges and no heavy shadows.
@@ -81,7 +84,7 @@ The production homepage and About page use copies of the approved illustration, 
 
 ## Implementation approach
 
-Use the existing React, TypeScript and Vite foundation. A static multi-page build with entries for `/` and `/about/` is the proposed approach, allowing both paths to work when opened directly or refreshed on GitHub Pages. Share the masthead, footer and styling between pages. Use ordinary links for page navigation and section anchors. Open external web links in a new tab using `target="_blank"` and `rel="noopener noreferrer"`. Keep the site static, with the owner-approved profile, résumé, and contact links. On the About page, place the LinkedIn profile action before the résumé link. On the homepage, the contact section presents LinkedIn as the first, primary action, followed by the email address.
+Use the existing React, TypeScript and Vite foundation. The static multi-page build has entries for `/`, `/about/`, and `/style/`, allowing each path to work when opened directly or refreshed on GitHub Pages. Share the masthead, footer and styling between pages. Use ordinary links for page navigation and section anchors. Open external web links in a new tab using `target="_blank"` and `rel="noopener noreferrer"`. Keep the site static, with the owner-approved profile, résumé, and contact links. On the About page, place the LinkedIn profile action before the résumé link. On the homepage, the contact section presents LinkedIn as the first, primary action, followed by the email address.
 
 Test the rendered headings, explicit page navigation, professional and project links, and meaningful accessibility attributes. Check the actual dev and production builds in a browser at desktop and mobile widths. Verify image assets, text contrast, keyboard focus, anchor navigation, direct About visits and refreshes, site metadata, and contact links. Add the project and consulting sections in the succeeding story once the core pages are working. The production deployment and custom domain are covered by the Publish website task.
 
@@ -96,6 +99,11 @@ Test the rendered headings, explicit page navigation, professional and project l
 - In [PR #14](https://github.com/klenwell/minwell/pull/14), Tom provided final copy edits for the About caption, the Doxo career paragraph, and the development-methodology sentence, and requested LinkedIn as the homepage’s primary contact action.
 - Tom identified the exact White Rabbit illustration in Project Gutenberg (image 2).
 - Use [klenwell@gmail.com](mailto:klenwell@gmail.com) and the LinkedIn profile as the public contact routes. Tom requested LinkedIn as the primary homepage contact action in the PR review. This is the contact email listed on Tom’s Recruiters wiki.
+
+## Owner decisions (2026-12-20)
+
+- Tom approved the public live style guide at `/style/` with a link in the shared footer in [#16](https://github.com/klenwell/minwell/issues/16).
+- Tom requested the final [Primetime](https://github.com/klenwell/minwell/pull/17#discussion_r4994416735) and [Work with me](https://github.com/klenwell/minwell/pull/17#discussion_r4994428535) copy refinements. These are incorporated in the homepage, tests, and prototype in #16.
 
 ## Decisions for owner review
 

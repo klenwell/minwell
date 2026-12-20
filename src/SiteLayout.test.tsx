@@ -47,6 +47,13 @@ describe.each([
     expect(footer).toContain('href="https://www.linkedin.com/in/klenwell/"');
   });
 
+  it('links to the public Style Guide in the footer', () => {
+    const markup = renderToStaticMarkup(<Component />);
+    const footer = /<footer.*<\/footer>/.exec(markup)?.[0];
+
+    expect(footer).toContain('<a href="/style/">Style Guide</a>');
+  });
+
   it('opens external web links in a new tab with safe relationship attributes', () => {
     const markup = renderToStaticMarkup(<Component />);
     const externalLinks = markup.match(/<a[^>]*href="https:\/\/[^"]+"[^>]*>/g) ?? [];

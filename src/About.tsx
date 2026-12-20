@@ -1,5 +1,6 @@
 import { ExternalLink, SiteLayout } from './SiteLayout';
 import { linkedIn, resume, email } from './links';
+import { TomPortrait } from './ImageFigures';
 
 export function About() {
   return (
@@ -29,15 +30,7 @@ export function About() {
             </a>
           </div>
         </div>
-        <figure className="portrait">
-          <img
-            src="/assets/tom-atwell.jpg"
-            alt="Tom Atwell smiling with Archie the cat behind him"
-            width="489"
-            height="693"
-          />
-          <figcaption>Tom getting mogged by Archie</figcaption>
-        </figure>
+        <TomPortrait />
       </section>
 
       <section className="section-block career-section">

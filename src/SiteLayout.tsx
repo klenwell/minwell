@@ -17,7 +17,7 @@ export function ExternalLink({ href, className, children }: ExternalLinkProps) {
 }
 
 interface SiteLayoutProps {
-  page: 'home' | 'about';
+  page: 'home' | 'about' | 'style';
   children: ReactNode;
 }
 
@@ -58,6 +58,9 @@ export function SiteLayout({ page, children }: SiteLayoutProps) {
           <div className="inline-links">
             <ExternalLink href="https://github.com/klenwell">GitHub</ExternalLink>
             <ExternalLink href={linkedIn}>LinkedIn</ExternalLink>
+            <a href="/style/" aria-current={page === 'style' ? 'page' : undefined}>
+              Style Guide
+            </a>
           </div>
         </footer>
       </div>
