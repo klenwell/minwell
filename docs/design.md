@@ -46,7 +46,7 @@ Tom approved **Barlow and Lora** after reviewing the [interactive typeface compa
 - **Barlow** (standard width, semibold 600) for the wordmark and each page’s H1. The [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/barlow) is self-hosted as WOFF2 with its [SIL Open Font License](design/prototype/assets/barlow-OFL.txt).
 - **Lora** for section headings, body text, subtitles, and italic captions. Use the regular and italic variable fonts, weights 400–700, with Georgia and Times New Roman as fallbacks. The [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/lora) is self-hosted as WOFF2 with its [SIL Open Font License](design/prototype/assets/lora-OFL.txt).
 - **System sans-serif** for navigation, links used as buttons, dates, and utility text. This distinction keeps long passages comfortable while making navigation easily identifiable.
-- The primary heading uses 5vw with a minimum of 36 px and a maximum of 72 px, section titles 34 to 42 px, body text 18 px, introductory paragraphs 20 px, and navigation and small labels about 14 px. Base text line height is 1.65, with tighter display headings. Limit longer prose to roughly 55–62 characters per line.
+- Type sizes use rem relative to the root font size, with viewport-based scaling within rem bounds for fluid headings. The primary heading uses `clamp(2.25rem, 5vw, 4.5rem)`, section titles `clamp(2.15rem, 3.5vw, 2.65rem)`, body text 1.125 rem, introductory paragraphs 1.125–1.25 rem, and navigation and utility text 0.8–0.9 rem. Base text line height is 1.65, with tighter display headings. Limit longer prose to roughly 55–62 characters per line.
 
 ### Palette
 

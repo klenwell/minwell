@@ -91,11 +91,11 @@ export function StyleGuide({ palette }: StyleGuideProps) {
         <h2>Typography</h2>
         <div className="guide-type">
           <div className="guide-type-row">
-            <p className="guide-label">H1 · Barlow 600 · 36–72 px</p>
+            <p className="guide-label">H1 · Barlow 600 · 2.25–4.5 rem (5vw)</p>
             <p className="heading-1">Tom Atwell</p>
           </div>
           <div className="guide-type-row">
-            <p className="guide-label">H2 · Lora 500 · 34–42 px</p>
+            <p className="guide-label">H2 · Lora 500 · 2.15–2.65 rem (3.5vw)</p>
             <p className="heading-2">Career highlights</p>
           </div>
           <div className="guide-type-row">
@@ -103,18 +103,18 @@ export function StyleGuide({ palette }: StyleGuideProps) {
             <p className="heading-3">FormulaFolios Investments</p>
           </div>
           <div className="guide-type-row">
-            <p className="guide-label">Subtitle · Lora · 1.2–1.85 rem</p>
+            <p className="guide-label">Subtitle · Lora 400 · 1.2–1.85 rem (2.5vw)</p>
             <p className="subtitle">Hands-on engineering leader</p>
           </div>
           <div className="guide-type-row">
-            <p className="guide-label">Lead · Lora · 18–20 px</p>
+            <p className="guide-label">Lead · Lora 400 · 1.125–1.25 rem</p>
             <p className="lead">
               I enjoy building and leading teams, developing clean software, and improving how
               development gets done.
             </p>
           </div>
           <div className="guide-type-row">
-            <p className="guide-label">Body · Lora 400 · 18 px</p>
+            <p className="guide-label">Body · Lora 400 · 1.125 rem</p>
             <p>
               Regular body text, <strong>bold text (700)</strong>, and <em>italic text</em>.
             </p>
@@ -126,7 +126,7 @@ export function StyleGuide({ palette }: StyleGuideProps) {
             </p>
           </div>
           <div className="guide-type-row">
-            <p className="guide-label">Utility text · System sans-serif</p>
+            <p className="guide-label">Utility text · System sans-serif · 0.8–0.9 rem</p>
             <div>
               <p className="date">2022–2026</p>
               <div className="inline-links">

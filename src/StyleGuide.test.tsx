@@ -80,6 +80,15 @@ describe('Style Guide', () => {
     expect(markup.match(/<h1>/g)).toHaveLength(1);
   });
 
+  it('labels the type sizes in rem and identifies viewport-based scaling', () => {
+    const markup = renderToStaticMarkup(<StyleGuide palette={palette} />);
+
+    expect(markup).toContain('H1 · Barlow 600 · 2.25–4.5 rem (5vw)');
+    expect(markup).toContain('H2 · Lora 500 · 2.15–2.65 rem (3.5vw)');
+    expect(markup).toContain('Lead · Lora 400 · 1.125–1.25 rem');
+    expect(markup).toContain('Body · Lora 400 · 1.125 rem');
+  });
+
   it('shows the existing subtitle, lead, body, secondary, and utility styles', () => {
     const markup = renderToStaticMarkup(<StyleGuide palette={palette} />);
 
