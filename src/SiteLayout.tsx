@@ -46,6 +46,7 @@ export function SiteLayout({ page, children }: SiteLayoutProps) {
             <a href="/about/" aria-current={page === 'about' ? 'page' : undefined}>
               About
             </a>
+            <a href="/#projects">Projects</a>
             <a href="/#contact">Contact</a>
           </nav>
         </header>

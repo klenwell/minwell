@@ -1,5 +1,6 @@
 import { ExternalLink, SiteLayout } from './SiteLayout';
 import { linkedIn, resume, email } from './links';
+import { RecentProjects } from './RecentProjects';
 
 export function App() {
   return (
@@ -37,6 +38,48 @@ export function App() {
           />
           <figcaption>The White Rabbit, illustrated by John Tenniel</figcaption>
         </figure>
+      </section>
+
+      <RecentProjects />
+
+      <section className="section-block split-section">
+        <h2>How I work</h2>
+        <div>
+          <p>
+            I apply the same disciplined engineering practices to agentic development that I’ve used
+            with human teams. I establish the product goals, define small deliverables with clear
+            acceptance criteria, and then use agents to implement and test each step. Continuous
+            integration, independent PR review, and my own review help maintain quality as we move
+            quickly.
+          </p>
+          <ul className="inline-links" aria-label="Examples of the development process">
+            <li>
+              <ExternalLink href="https://github.com/klenwell/minwell/blob/main/docs/pitches/20261219-first-pitch.md">
+                Read the pitch
+              </ExternalLink>
+            </li>
+            <li>
+              <ExternalLink href="https://github.com/users/klenwell/projects/6">
+                Explore the Project
+              </ExternalLink>
+            </li>
+            <li>
+              <ExternalLink href="https://github.com/klenwell/minwell/issues/3">
+                See a step issue
+              </ExternalLink>
+            </li>
+            <li>
+              <ExternalLink href="https://github.com/klenwell/minwell/pull/6">
+                See a step PR
+              </ExternalLink>
+            </li>
+            <li>
+              <ExternalLink href="https://github.com/klenwell/minwell/releases/tag/v0.1.0">
+                View v0.1.0 release
+              </ExternalLink>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <section id="contact" tabIndex={-1} className="section-block split-section contact-section">

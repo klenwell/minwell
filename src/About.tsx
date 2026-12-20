@@ -84,7 +84,8 @@ export function About() {
         <div>
           <p>
             I’m looking for my next full-time role and welcome conversations about consulting or
-            part-time work.
+            part-time work. Explore my <a href="/#projects">recent projects</a>, including the
+            public repository behind this website.
           </p>
           <div className="actions">
             <a className="primary-link" href={`mailto:${email}`}>
