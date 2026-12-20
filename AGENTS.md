@@ -84,6 +84,12 @@ Use Node.js 24 as specified in `.nvmrc` (`nvm use` when using nvm). Install depe
 
 Before opening a PR, run `npm run lint && npm run typecheck && npm test && npm run format:check && npm run build`. The CI job **Lint, test and build** runs the same checks on pull requests and changes to `main`. Original pitches and approved milestone documents retain their original formatting.
 
+## Deployment
+
+The production URL is [https://minwell.org/](https://minwell.org/). GitHub Pages uses the [CI workflow](.github/workflows/ci.yml) to deploy the static `dist/` build after successful quality checks on pushes to `main`. Pull request runs verify the build. The `github-pages` environment handles deployments.
+
+After a publishing merge, check both **Lint, test and build** and **Deploy to GitHub Pages** for the merged commit and verify the live Home, About, and Style Guide routes over HTTPS. Follow the [deployment and recovery instructions](README.md#deployment) for failed deployments. Changes to the Pages custom domain or DNS records require the owner's review and approval.
+
 ## Review and public record
 
 Use the [PR review procedure](docs/workflow.md#pr-review) to assess each step against its acceptance criteria, correctness, test coverage and CI results. Make clear which checks require the owner's manual verification. The PR documents actual results, failures encountered and any skipped should criteria. The coding agent hands the PR over for the owner to run a separate formal review. The owner retains the merge decision.
