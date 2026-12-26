@@ -22,9 +22,9 @@ describe('shouldCountVisit', () => {
 });
 
 describe('loadVisitCounter', () => {
-  function visit(origin: string) {
+  function visit(origin: string, doNotTrack: string | null = null) {
     const added: unknown[] = [];
-    vi.stubGlobal('window', { location: { origin }, navigator: { doNotTrack: null } });
+    vi.stubGlobal('window', { location: { origin }, navigator: { doNotTrack } });
     vi.stubGlobal('document', {
       createElement: (tag: string) => ({ tag, dataset: {} }),
       head: { append: (element: unknown) => added.push(element) },
@@ -55,6 +55,12 @@ describe('loadVisitCounter', () => {
   describe('when the page is running locally', () => {
     it('adds no script', () => {
       expect(visit('http://localhost:5175')).toEqual([]);
+    });
+  });
+
+  describe('when the browser has Do Not Track enabled', () => {
+    it('adds no script', () => {
+      expect(visit('https://minwell.org', '1')).toEqual([]);
     });
   });
 });
