@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import type { ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
+import { loadVisitCounter } from './analytics';
 import './styles.css';
 
 export function mountPage(page: ReactNode) {
@@ -11,4 +12,5 @@ export function mountPage(page: ReactNode) {
   }
 
   createRoot(root).render(<StrictMode>{page}</StrictMode>);
+  loadVisitCounter();
 }
